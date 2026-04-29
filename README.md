@@ -50,6 +50,28 @@ python scripts/new_codex_plugin.py team-tools --include-skill --add-to-marketpla
 
 On systems where `python` is not the command name, use `python3` instead. Windows PowerShell equivalents are still available in `scripts/*.ps1`.
 
+## macOS Setup
+
+macOS usually provides `python3`, so use these commands:
+
+```bash
+python3 scripts/new_codex_skill.py release-notes
+python3 scripts/new_codex_plugin.py team-tools --include-skill --add-to-marketplace
+```
+
+For the `jira-mcp` plugin, make sure Node.js and npm are installed so `npx` is available:
+
+```bash
+node --version
+npx --version
+```
+
+If either command is missing, install Node.js from `https://nodejs.org/` or with Homebrew:
+
+```bash
+brew install node
+```
+
 ## Included Skills
 
 - `project-spec-writer`: Organizes project documents and creates or updates a traceable `spec.md` from briefs, notes, requirements, decisions, and related materials.
@@ -65,6 +87,24 @@ On systems where `python` is not the command name, use `python3` instead. Window
 - Use `agents/openai.yaml` for OpenAI-facing UI metadata on skills.
 - Keep plugin manifests under `plugins/<plugin-name>/.codex-plugin/plugin.json`.
 - Treat this repo as your authoring workspace; copy or publish finished assets elsewhere only when needed.
+
+## Agent Notes
+
+Codex agents should read `AGENTS.md` before making structural changes. It documents repo conventions, validation commands, plugin catalog rules, and safety notes for secrets.
+
+## Validation
+
+Run the repo validator after changing scripts, skills, plugins, or catalog files:
+
+```bash
+python scripts/validate_repo.py
+```
+
+Use `python3` on systems where `python` is not the command name. The validator checks Python scripts, JSON files, and skill metadata.
+
+## Contributing
+
+Use conventional commits for all future changes, such as `feat: add jira helper skill`, `fix: correct plugin manifest`, or `docs: update mac setup`.
 
 ## Suggested Workflow
 
