@@ -11,6 +11,8 @@ This repository is set up to be the source of truth for your custom Codex and Op
 |       `-- marketplace.json
 |-- plugins/
 |-- scripts/
+|   |-- new_codex_plugin.py
+|   |-- new_codex_skill.py
 |   |-- New-CodexPlugin.ps1
 |   `-- New-CodexSkill.ps1
 |-- skills/
@@ -28,7 +30,7 @@ This repository is set up to be the source of truth for your custom Codex and Op
 - `templates/`
   Starter files used by the scaffolding scripts so new items stay consistent.
 - `scripts/`
-  PowerShell helpers for creating new skills and plugins quickly.
+  Cross-platform Python helpers plus Windows PowerShell helpers for creating new skills and plugins quickly.
 - `.agents/plugins/marketplace.json`
   Optional local marketplace catalog for repo-managed plugins.
 
@@ -36,17 +38,17 @@ This repository is set up to be the source of truth for your custom Codex and Op
 
 Create a standalone skill:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\New-CodexSkill.ps1 -Name "release-notes"
+```bash
+python scripts/new_codex_skill.py release-notes
 ```
 
 Create a plugin and add it to the local marketplace file:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\New-CodexPlugin.ps1 -Name "team-tools" -IncludeSkill -AddToMarketplace
+```bash
+python scripts/new_codex_plugin.py team-tools --include-skill --add-to-marketplace
 ```
 
-If your PowerShell policy already allows local scripts, you can also run the `.ps1` files directly.
+On systems where `python` is not the command name, use `python3` instead. Windows PowerShell equivalents are still available in `scripts/*.ps1`.
 
 ## Included Skills
 
@@ -66,7 +68,7 @@ If your PowerShell policy already allows local scripts, you can also run the `.p
 
 ## Suggested Workflow
 
-1. Scaffold a new skill or plugin with the PowerShell helpers.
+1. Scaffold a new skill or plugin with the Python helpers.
 2. Replace the placeholder metadata and prompts.
 3. Add any `scripts/`, `references/`, or `assets/` that the skill needs.
 4. Version everything here with git as your long-term catalog.
