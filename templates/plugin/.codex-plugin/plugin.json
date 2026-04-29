@@ -1,0 +1,44 @@
+{
+  "name": "__PLUGIN_NAME__",
+  "version": "0.1.0",
+  "description": "__PLUGIN_DESCRIPTION__",
+  "author": {
+    "name": "[TODO: your-name]",
+    "email": "[TODO: your-email@example.com]",
+    "url": "[TODO: https://your-site-or-profile]"
+  },
+  "homepage": "[TODO: https://docs.example.com/__PLUGIN_NAME__]",
+  "repository": "[TODO: https://github.com/you/__PLUGIN_NAME__]",
+  "license": "[TODO: MIT]",
+  "keywords": [
+    "codex",
+    "plugin"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "__PLUGIN_DISPLAY_NAME__",
+    "shortDescription": "__PLUGIN_SHORT_DESCRIPTION__",
+    "longDescription": "[TODO: Explain what this plugin does, how it helps, and what it bundles.]",
+    "developerName": "[TODO: Your Name or Team]",
+    "category": "__PLUGIN_CATEGORY__",
+    "capabilities": [
+      "[TODO: Interactive]",
+      "[TODO: Write]"
+    ],
+    "websiteURL": "[TODO: https://your-site-or-docs]",
+    "privacyPolicyURL": "[TODO: https://your-site/privacy]",
+    "termsOfServiceURL": "[TODO: https://your-site/terms]",
+    "defaultPrompt": [
+      "[TODO: starter prompt 1]",
+      "[TODO: starter prompt 2]",
+      "[TODO: starter prompt 3]"
+    ],
+    "brandColor": "[TODO: #3B82F6]",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshot1.png"
+    ]
+  }
+}
+

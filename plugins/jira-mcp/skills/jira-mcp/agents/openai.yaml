@@ -1,0 +1,9 @@
+interface:
+  display_name: "Jira MCP"
+  short_description: "Work with Jira through Atlassian MCP"
+  default_prompt: "Use $jira-mcp to find Jira issues, create tickets from notes, or summarize project activity."
+
+policy:
+  allow_implicit_invocation: true
+
+

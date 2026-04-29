@@ -1,0 +1,42 @@
+{
+  "name": "jira-mcp",
+  "version": "0.1.0",
+  "description": "Connect Codex to Jira through the Atlassian Rovo MCP Server.",
+  "author": {
+    "name": "MFaraji"
+  },
+  "homepage": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+  "repository": "[TODO: add repository URL when published]",
+  "license": "[TODO: choose a license]",
+  "keywords": [
+    "atlassian",
+    "jira",
+    "mcp",
+    "rovo"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Jira MCP",
+    "shortDescription": "Connect Codex to Jira via Atlassian MCP",
+    "longDescription": "Connect Codex to Jira through Atlassian's Rovo MCP Server using OAuth-based access. The same Atlassian MCP server can also expose Confluence and Compass tools depending on account permissions and organization settings.",
+    "developerName": "MFaraji",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/",
+    "privacyPolicyURL": "https://www.atlassian.com/legal/privacy-policy",
+    "termsOfServiceURL": "https://www.atlassian.com/legal/cloud-terms-of-service",
+    "defaultPrompt": [
+      "Find my open Jira issues",
+      "Create Jira tickets from these notes",
+      "Summarize recent Jira activity"
+    ],
+    "brandColor": "#0052CC",
+    "screenshots": []
+  }
+}
+

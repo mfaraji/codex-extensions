@@ -1,0 +1,8 @@
+interface:
+  display_name: "__SKILL_DISPLAY_NAME__"
+  short_description: "__SKILL_SHORT_DESCRIPTION__"
+  default_prompt: "__SKILL_DEFAULT_PROMPT__"
+
+policy:
+  allow_implicit_invocation: true
+

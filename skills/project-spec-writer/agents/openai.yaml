@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Spec Writer"
+  short_description: "Organize docs and maintain spec.md"
+  default_prompt: "Use $project-spec-writer to organize project documents, generate spec.md, or update it from changed files."
